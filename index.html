@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <title>ORBIT // PS4 HOST</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">O</span><span>ORBIT<span class="brand-light"> / PS4 HOST</span></span></div>
+      <span class="version">FW PROFILE · 13.50</span>
+    </header>
+
+    <section class="hero">
+      <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <p class="eyebrow">PLAYSTATION 4 · OFFLINE HOST</p>
+      <h1>READY WHEN<br><span>YOU ARE.</span></h1>
+      <p class="intro">Simpan halaman dan payload ke cache browser untuk akses offline.</p>
+      <div class="cache-panel">
+        <div class="cache-symbol"><span></span><span></span><span></span></div>
+        <div class="cache-copy">
+          <strong id="state-title">CACHE NOT INITIALIZED</strong>
+          <small id="state-detail">Tekan tombol untuk menyimpan file host.</small>
+        </div>
+        <span class="pulse" id="pulse"></span>
+      </div>
+      <button id="cache-button" type="button"><span class="button-icon">↓</span><span id="button-label">CACHE</span></button>
+      <p id="message" class="message" role="status">Koneksi internet diperlukan untuk cache pertama kali.</p>
+    </section>
+
+    <section class="payload-card">
+      <div class="card-head"><div><p class="eyebrow">PAYLOAD PACKAGE</p><h2>GoldHEN</h2></div><span class="bin-chip">.BIN</span></div>
+      <div class="file-row">
+        <div class="file-badge">BIN</div>
+        <div class="file-meta"><strong>goldhen.bin</strong><small>286.25 KB · Local cache target</small></div>
+        <span class="file-state" id="file-state">WAITING</span>
+      </div>
+      <div class="divider"></div>
+      <div class="footnote"><span class="tiny-dot"></span> Cache package includes page assets and payload file.</div>
+    </section>
+
+    <footer><span>ORBIT SYSTEMS</span><span>STATIC HOST INTERFACE · GITHUB PAGES</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
